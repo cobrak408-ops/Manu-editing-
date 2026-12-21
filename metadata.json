@@ -1,0 +1,6 @@
+{
+  "name": "Luma",
+  "description": "A darkroom-inspired photo editing studio with a preset filter library, intensity controls, precision color adjustments, crop, drawing, text overlays, frames, and high-res export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

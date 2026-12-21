@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Luma</string>
+    <string name="studio_tagline">Photo Studio</string>
+    <string name="open_photo">Open Photo</string>
+    <string name="open_photo_subtitle">Pick any photo from your library</string>
+    <string name="sample_photos_title">Studio Samples</string>
+    <string name="recent_edits_title">Recent Edits</string>
+    <string name="recent_edits_empty_title">Your darkroom awaits</string>
+    <string name="recent_edits_empty_body">Edited photos and saved looks will appear here so you can reopen them anytime.</string>
+    <string name="featured_filters_title">Filter Library</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+    <string name="share_photo">Share</string>
+    <string name="export_title">Export Photo</string>
+    <string name="reset_all">Reset</string>
+    <string name="compare_hint">Hold to compare original</string>
+    <string name="save_look">Save Look</string>
+    <string name="saved_look_success">Custom filter added to your library</string>
+    <string name="export_success">Saved to Pictures/Luma</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_body">You have unsaved edits on this photo. Leave the editor anyway?</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+</resources>
